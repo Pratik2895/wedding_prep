@@ -81,6 +81,9 @@
   table.bills td.num{text-align:right; white-space:nowrap;}
   table.bills th.num{text-align:right;}
   .paid{color:#2e7d32; font-weight:700;}
+  ul.pending-list li label{display:flex; gap:10px; align-items:flex-start; cursor:pointer;}
+  ul.pending-list input[type="checkbox"]{width:19px; height:19px; margin-top:2px; accent-color:var(--maroon); flex:0 0 auto; cursor:pointer;}
+  ul.pending-list li.done span{color:var(--muted); text-decoration:line-through;}
   footer{text-align:center; color:var(--muted); font-size:13.5px; margin-top:34px; line-height:1.7;}
   footer .hearts{color:var(--maroon); font-size:17px;}
   @media (max-width:520px){
@@ -108,6 +111,23 @@
   <a href="#d04" data-day="2027-01-04">4 Jan • Wedding</a>
   <a href="#d05" data-day="2027-01-05">5 Jan</a>
 </nav>
+
+<!-- PENDING WORK -->
+<section class="info" id="pending">
+  <h2>Pending Work • બાકી કામ</h2>
+  <p style="font-size:14.5px; color:var(--muted); margin-bottom:8px;">Tick things off as they get done — your ticks stay saved on this device.</p>
+  <ul class="pending-list">
+    <li><label><input type="checkbox" data-pw="pw1"> <span><b>Fri 1 Jan, 9:00 AM</b> — Beard shaping (7 Sky) + manicure / pedicure (House of Nail, AR Mall)</span></label></li>
+    <li><label><input type="checkbox" data-pw="pw2"> <span><b>Fri 1 Jan, 1:25 PM</b> — Mantra Decor delivery at home (₹800 due)</span></label></li>
+    <li><label><input type="checkbox" data-pw="pw3"> <span><b>Fri 1 Jan, 6:00 PM</b> — Maa Krupa flowers (₹700)</span></label></li>
+    <li><label><input type="checkbox" data-pw="pw4"> <span><b>Sat 2 Jan, 8:30 AM</b> — Engagement (Chandla Vidhi) at Heer Farm, lunch after</span></label></li>
+    <li><label><input type="checkbox" data-pw="pw5"> <span><b>Sat 2 Jan, 6:26 PM</b> — Mantra Decor items return</span></label></li>
+    <li><label><input type="checkbox" data-pw="pw6"> <span><b>Sun 3 Jan, 9:00 AM</b> — Krishna Boutique + Kids Wala outfit deliveries at home</span></label></li>
+    <li><label><input type="checkbox" data-pw="pw7"> <span><b>Mon 4 Jan</b> — Wedding day at Vedant Farm (7 AM Mandap → 8 PM Hast Milap)</span></label></li>
+    <li><label><input type="checkbox" data-pw="pw8"> <span><b>Tue 5 Jan, 10:00 AM</b> — Returns: Krishna Boutique outfits + Kids Wala ethnic wear</span></label></li>
+    <li><label><input type="checkbox" data-pw="pw9"> <span><b>Payments due</b> — Krishna Boutique ₹28,000 • Mantra Decor ₹800 • Maa Krupa ₹6,900</span></label></li>
+  </ul>
+</section>
 
 <!-- 31 DEC -->
 <section class="day" id="d31" data-day="2026-12-31">
@@ -246,6 +266,17 @@
   else if (diff === 1) el.textContent = 'Tomorrow is the wedding day';
   else if (diff === 0) el.textContent = 'Today is the wedding day!';
   else el.textContent = 'Married on 4 January 2027';
+  // Pending-work ticks, saved on this device
+  document.querySelectorAll('ul.pending-list input[type="checkbox"]').forEach(function(box){
+    var key = 'wedding-prep-' + box.getAttribute('data-pw');
+    try {
+      if (localStorage.getItem(key) === '1') { box.checked = true; box.closest('li').classList.add('done'); }
+      box.addEventListener('change', function(){
+        localStorage.setItem(key, box.checked ? '1' : '0');
+        box.closest('li').classList.toggle('done', box.checked);
+      });
+    } catch (e) { /* private mode: ticks just don't persist */ }
+  });
 })();
 </script>
 </body>
