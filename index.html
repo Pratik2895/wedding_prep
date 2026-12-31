@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pratik &amp; Aishwarya • Urvisha &amp; Ravi — Wedding Timeline</title>
+<meta name="description" content="A to Z wedding event timeline, 31 Dec 2026 – 5 Jan 2027, Surat. Engagement 2 Jan at Heer Farm, wedding 4 Jan at Vedant Farm.">
+<style>
+  :root{
+    --maroon:#7b1e2b; --maroon-dark:#5c1420; --gold:#c9a227; --gold-light:#e8c766;
+    --cream:#fdf8f0; --card:#fffdf8; --ink:#2b1d1d; --muted:#7a6a63; --line:#eadfce;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{font-family:Georgia,'Times New Roman',serif; background:var(--cream); color:var(--ink); line-height:1.55;}
+  .wrap{max-width:760px; margin:0 auto; padding:0 16px 64px;}
+  header.hero{
+    background:linear-gradient(160deg,var(--maroon-dark),var(--maroon) 60%,#8e2434);
+    color:#fdf6e3; text-align:center; padding:44px 20px 36px;
+    border-bottom:4px solid var(--gold);
+  }
+  header.hero .om{font-size:15px; letter-spacing:2px; color:var(--gold-light);}
+  header.hero h1{font-size:30px; line-height:1.3; margin:14px 0 6px; font-weight:700;}
+  header.hero h1 .amp{color:var(--gold-light); font-style:italic;}
+  header.hero .sub{font-size:16px; opacity:.92;}
+  header.hero .dates{
+    display:inline-block; margin-top:18px; padding:8px 18px;
+    border:1px solid var(--gold-light); border-radius:999px;
+    font-size:15px; letter-spacing:.5px;
+  }
+  #countdown{margin-top:14px; font-size:15px; color:var(--gold-light);}
+  nav.days{
+    display:flex; gap:8px; flex-wrap:wrap; justify-content:center;
+    padding:16px 0 4px; position:sticky; top:0; z-index:5;
+    background:linear-gradient(var(--cream) 82%, rgba(253,248,240,0));
+  }
+  nav.days a{
+    text-decoration:none; color:var(--maroon); background:#fff;
+    border:1px solid var(--line); border-radius:999px; padding:6px 13px; font-size:14px;
+  }
+  nav.days a.today-link{border-color:var(--gold); background:#fdf3d0; font-weight:700;}
+  section.day{
+    background:var(--card); border:1px solid var(--line); border-left:5px solid var(--gold);
+    border-radius:12px; padding:20px 20px 14px; margin:22px 0;
+    box-shadow:0 2px 10px rgba(123,30,43,.06);
+  }
+  section.day.today{border-left-color:var(--maroon); box-shadow:0 0 0 2px var(--gold), 0 4px 16px rgba(123,30,43,.12);}
+  section.day .day-head{display:flex; flex-wrap:wrap; align-items:baseline; gap:8px;}
+  section.day h2{font-size:22px; color:var(--maroon);}
+  section.day .gu{font-size:19px; color:var(--gold); font-weight:700;}
+  section.day .date{margin-left:auto; font-size:14px; color:var(--muted); white-space:nowrap;}
+  .badge{
+    display:inline-block; font-size:12px; letter-spacing:1px; text-transform:uppercase;
+    background:var(--maroon); color:#fff; border-radius:999px; padding:3px 10px; vertical-align:middle;
+  }
+  .badge.today-badge{background:var(--gold); color:var(--maroon-dark);}
+  ul.events{list-style:none; margin-top:12px;}
+  ul.events li{
+    display:flex; gap:12px; padding:11px 0; border-top:1px dashed var(--line);
+  }
+  ul.events li:first-child{border-top:none;}
+  .time{flex:0 0 86px; font-weight:700; color:var(--maroon); font-size:15px;}
+  .what b{display:block; font-size:16.5px;}
+  .what .gu2{color:#8a6d1f; font-size:14.5px;}
+  .what p{font-size:14.5px; color:#4a3a35; margin-top:2px;}
+  .what .note{font-size:13.5px; color:var(--muted);}
+  section.info{
+    background:var(--card); border:1px solid var(--line); border-radius:12px;
+    padding:20px; margin:22px 0;
+  }
+  section.info h2{font-size:20px; color:var(--maroon); margin-bottom:12px;}
+  section.info h3{font-size:16.5px; color:var(--maroon); margin:16px 0 6px;}
+  section.info p, section.info li{font-size:15px;}
+  section.info ul{list-style:none;}
+  section.info li{padding:7px 0; border-top:1px dashed var(--line);}
+  section.info li:first-child{border-top:none;}
+  section.info .lbl{font-weight:700;}
+  section.info .ph{color:var(--muted); font-size:14px;}
+  table.bills{width:100%; border-collapse:collapse; font-size:14.5px; margin-top:6px;}
+  table.bills th, table.bills td{padding:8px 6px; border-top:1px solid var(--line); text-align:left; vertical-align:top;}
+  table.bills th{color:var(--maroon); font-size:13px; text-transform:uppercase; letter-spacing:.5px;}
+  table.bills td.num{text-align:right; white-space:nowrap;}
+  table.bills th.num{text-align:right;}
+  .paid{color:#2e7d32; font-weight:700;}
+  footer{text-align:center; color:var(--muted); font-size:13.5px; margin-top:34px; line-height:1.7;}
+  footer .hearts{color:var(--maroon); font-size:17px;}
+  @media (max-width:520px){
+    header.hero h1{font-size:25px;}
+    .time{flex-basis:72px; font-size:14px;}
+    section.day h2{font-size:20px;}
+  }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="om">॥ શ્રી ગણેશાય નમઃ ॥</div>
+  <h1>Pratik <span class="amp">&amp;</span> Aishwarya<br><span style="font-size:20px;">•</span> Urvisha <span class="amp">&amp;</span> Ravi</h1>
+  <div class="sub">Wedding Week Timeline &nbsp;•&nbsp; Surat<br>Two weddings, one celebration — both couples marry on Monday, 4 January 2027</div>
+  <div class="dates">31 December 2026 — 5 January 2027</div>
+  <div id="countdown"></div>
+</header>
+
+<div class="wrap">
+<nav class="days" id="daynav">
+  <a href="#d31" data-day="2026-12-31">31 Dec</a>
+  <a href="#d01" data-day="2027-01-01">1 Jan</a>
+  <a href="#d02" data-day="2027-01-02">2 Jan • Engagement</a>
+  <a href="#d03" data-day="2027-01-03">3 Jan</a>
+  <a href="#d04" data-day="2027-01-04">4 Jan • Wedding</a>
+  <a href="#d05" data-day="2027-01-05">5 Jan</a>
+</nav>
+
+<!-- 31 DEC -->
+<section class="day" id="d31" data-day="2026-12-31">
+  <div class="day-head"><h2>Thursday, 31 Dec 2026</h2><span class="gu">તૈયારી</span><span class="date">Prep day</span></div>
+  <ul class="events">
+    <li><div class="time">Booked</div><div class="what"><b>Mantra Decor — engagement setup booked</b><p>Khali stendi × 1, Minara × 2 (Order 314). Delivery at home on 1 Jan, 1:25 PM. Return 2 Jan, 6:26 PM.</p></div></li>
+    <li><div class="time">Booked</div><div class="what"><b>Kids Wala — mens ethnic wear ordered</b><p>Two orders (Bills 1351 &amp; 1326). Delivery 3 Jan, return 5 Jan. 6, Madhavdarshan Soc., Satellite Road, Bhojal Ram Chowk, Mota Varachha.</p></div></li>
+    <li><div class="time">Booked</div><div class="what"><b>Sanvi — lagna geet / halarda singer</b><p>Booked for 31 Dec, 2, 3 &amp; 4 Jan. <span class="note">📞 70162 84122</span></p></div></li>
+    <li><div class="time">Done</div><div class="what"><b>Groom prep — haircut &amp; facial done (30 Dec)</b><p>Textured crop, low taper. Final cut settled in time for the engagement.</p></div></li>
+  </ul>
+</section>
+
+<!-- 1 JAN -->
+<section class="day" id="d01" data-day="2027-01-01">
+  <div class="day-head"><h2>Friday, 1 Jan 2027</h2><span class="gu">છેલ્લો તૈયારી દિવસ</span><span class="date">Last prep day</span></div>
+  <ul class="events">
+    <li><div class="time">9:00 AM</div><div class="what"><b>Groom — beard shaping &amp; manicure / pedicure</b><span class="gu2">દાઢી અને નખ — હાથ રીંગ ફોટામાં દેખાશે</span><p>Beard shaping &amp; neckline tidy at 7 Sky, then clean manicure &amp; pedicure (no colour) at House of Nail, 201 AR Mall. Nothing new on hair or skin.</p><p class="note">7 Sky: 63539 29255 (9 AM–10 PM) • House of Nail: 83479 48928 (10 AM–8 PM, reservation recommended)</p></div></li>
+    <li><div class="time">1:25 PM</div><div class="what"><b>Mantra Decor delivery at home</b><p>Stands &amp; minarets arrive for the engagement setup. ₹800 — unpaid.</p></div></li>
+    <li><div class="time">6:00 PM</div><div class="what"><b>Maa Krupa — flowers</b><p>Flowers for the home / engagement prep. ₹700.</p></div></li>
+  </ul>
+</section>
+
+<!-- 2 JAN -->
+<section class="day" id="d02" data-day="2027-01-02">
+  <div class="day-head"><h2>Saturday, 2 Jan 2027</h2><span class="gu">સગાઈ • ચાંદલા વિધિ</span><span class="date">Engagement day</span> <span class="badge">Main event</span></div>
+  <ul class="events">
+    <li><div class="time">8:30 AM</div><div class="what"><b>Chandla Vidhi (Engagement)</b><span class="gu2">ચાંદલા વિધિ</span><p>Pratik &amp; Aishwarya — rings and blessings at <b>Heer Farm</b>, Mota Varachha – Gothan Road, Upli Colony, Surat 394105.</p><p class="note">Heer Farm: 82389 48088, 75673 71452, 99132 49194</p></div></li>
+    <li><div class="time">After</div><div class="what"><b>Bhojan Samarambh — lunch</b><span class="gu2">ભોજન સમારંભ</span><p>Lunch for all guests at Heer Farm, right after the ceremony.</p></div></li>
+    <li><div class="time">6:26 PM</div><div class="what"><b>Mantra Decor items return</b><p>Stands &amp; minarets go back the same evening.</p></div></li>
+    <li><div class="time">All day</div><div class="what"><b>B/S Art — chhab decoration</b><p>Engagement decoration (Bill 580). G-4, Angel Business Center, ABC Circle, Sudama Chowk, Mota Varachha. <span class="note">📞 63514 73178 / 90161 90450</span></p></div></li>
+  </ul>
+</section>
+
+<!-- 3 JAN -->
+<section class="day" id="d03" data-day="2027-01-03">
+  <div class="day-head"><h2>Sunday, 3 Jan 2027</h2><span class="gu">પોશાક દિવસ</span><span class="date">Outfit day • rest</span></div>
+  <ul class="events">
+    <li><div class="time">9:00 AM</div><div class="what"><b>Krishna Boutique — outfit delivery at home</b><p>Rented outfits arrive (RNT #1223). Return Mon 5 Jan, 10:00 AM.</p><p class="note">Total ₹40,000 • ₹12,000 advance paid • ₹28,000 outstanding</p></div></li>
+    <li><div class="time">Morning</div><div class="what"><b>Kids Wala — mens ethnic delivery</b><p>Both orders arrive (Bills 1351 &amp; 1326). Return Mon 5 Jan.</p></div></li>
+    <li><div class="time">All day</div><div class="what"><b>Rest &amp; light styling only</b><p>No new treatments today. Groom: light styling and beard neckline clean-up only.</p></div></li>
+  </ul>
+</section>
+
+<!-- 4 JAN -->
+<section class="day" id="d04" data-day="2027-01-04">
+  <div class="day-head"><h2>Monday, 4 Jan 2027</h2><span class="gu">લગ્ન</span><span class="date">Wedding day</span> <span class="badge">Main event</span></div>
+  <ul class="events">
+    <li><div class="time">7:00 AM</div><div class="what"><b>Mandap Muhurat</b><span class="gu2">મંડપ મુહૂર્ત</span><p>At <b>Vedant Farm</b>, Shivanjali Heights, 1 Pedar Road, Surat 394101.</p></div></li>
+    <li><div class="time">11:00 AM</div><div class="what"><b>Bhojan Samarambh — lunch</b><span class="gu2">ભોજન સમારંભ</span><p>Lunch for all guests at Vedant Farm.</p></div></li>
+    <li><div class="time">5:00 PM</div><div class="what"><b>Jaan Prasthan</b><span class="gu2">જાન પ્રસ્થાન</span><p>Baraat departs from home (A-804, Krishna Avenue) for Vedant Farm.</p></div></li>
+    <li><div class="time">6:00 PM</div><div class="what"><b>Jaan Aagman</b><span class="gu2">જાન આગમન</span><p>Baraat arrives at Vedant Farm.</p></div></li>
+    <li><div class="time">7:00 PM</div><div class="what"><b>Bhojan Samarambh — dinner</b><span class="gu2">ભોજન સમારંભ</span><p>Dinner for all guests at Vedant Farm.</p></div></li>
+    <li><div class="time">8:00 PM</div><div class="what"><b>Hast Milap</b><span class="gu2">હસ્ત મિલાપ</span><p>The wedding ceremony — Pratik &amp; Aishwarya, and Urvisha &amp; Ravi.</p></div></li>
+    <li><div class="time">All day</div><div class="what"><b>Maa Krupa — flowers &amp; decoration</b><p>Car decor, garlands &amp; flowers for the wedding (Bill 317).</p></div></li>
+  </ul>
+</section>
+
+<!-- 5 JAN -->
+<section class="day" id="d05" data-day="2027-01-05">
+  <div class="day-head"><h2>Tuesday, 5 Jan 2027</h2><span class="gu">પરત</span><span class="date">Returns</span></div>
+  <ul class="events">
+    <li><div class="time">10:00 AM</div><div class="what"><b>Krishna Boutique — outfits return</b><p>Rented outfits go back. No cancellation, no refund — check every piece before returning.</p></div></li>
+    <li><div class="time">Morning</div><div class="what"><b>Kids Wala — ethnic wear return</b><p>Both orders back the same day.</p></div></li>
+  </ul>
+</section>
+
+<!-- VENUES -->
+<section class="info">
+  <h2>Venues • સ્થળો</h2>
+  <h3>🏠 Home — A-804, Krishna Avenue</h3>
+  <p>Behind Gajera School, Yamuna Chowk, Mota Varachha, Surat.<br><span class="ph">📞 82387 48088 • 75673 71452 • 99132 49194</span></p>
+  <h3>💍 Heer Farm — Engagement (2 Jan)</h3>
+  <p>Mota Varachha – Gothan Road, Upli Colony, Mota Varachha, Surat, Gujarat 394105.<br><span class="ph">📞 82389 48088 • 75673 71452 • 99132 49194</span></p>
+  <h3>💒 Vedant Farm — Wedding (4 Jan)</h3>
+  <p>Shivanjali Heights, 1 Pedar Road, Surat, Gujarat 394101.</p>
+</section>
+
+<!-- VENDORS -->
+<section class="info">
+  <h2>Vendors &amp; Contacts • સંપર્કો</h2>
+  <ul>
+    <li><span class="lbl">7 Sky Unisex Salon</span> — groom beard shaping <span class="ph">• 63539 29255</span></li>
+    <li><span class="lbl">House of Nail, 201 AR Mall</span> — manicure / pedicure <span class="ph">• 83479 48928</span></li>
+    <li><span class="lbl">Krishna Boutique</span> — outfits on rent <span class="ph">• 97375 23684 • 0261-2551811</span></li>
+    <li><span class="lbl">Kids Wala Mens Ethnic</span> — mens ethnic wear <span class="ph">• 93139 15510 • 97732 92087</span></li>
+    <li><span class="lbl">Maa Krupa Flowers &amp; Decoration</span> — flowers &amp; decor <span class="ph">• 96015 38325 • 91067 38325</span></li>
+    <li><span class="lbl">B/S Art Chhab Decoration</span> — engagement decor <span class="ph">• 63514 73178 • 90161 90450</span></li>
+    <li><span class="lbl">Mantra Decor</span> — stands &amp; minarets (Order 314)</li>
+    <li><span class="lbl">Sanvi</span> — lagna geet / halarda singer <span class="ph">• 70162 84122</span></li>
+    <li><span class="lbl">Khodal Tara Rasoi</span> — catering <span class="ph">• 99251 98666</span></li>
+  </ul>
+</section>
+
+<!-- BILLS -->
+<section class="info">
+  <h2>Bills at a Glance • હિસાબ</h2>
+  <table class="bills">
+    <tr><th>Vendor</th><th class="num">Total</th><th class="num">Paid</th><th class="num">Due</th></tr>
+    <tr><td>Krishna Boutique (outfits)</td><td class="num">₹40,000</td><td class="num">₹12,000</td><td class="num">₹28,000</td></tr>
+    <tr><td>Mantra Decor (stands &amp; minarets)</td><td class="num">₹800</td><td class="num">—</td><td class="num">₹800</td></tr>
+    <tr><td>Maa Krupa — 4 Jan (flowers &amp; decor)</td><td class="num">₹10,900</td><td class="num">₹4,000</td><td class="num">₹6,900</td></tr>
+    <tr><td>Maa Krupa — 1 Jan (flowers)</td><td class="num">₹700</td><td class="num">—</td><td class="num">—</td></tr>
+    <tr><td>Kids Wala — Bill 1351</td><td class="num">₹7,000</td><td class="num">—</td><td class="num">—</td></tr>
+    <tr><td>Kids Wala — Bill 1326 (Kanani Himmatbhai)</td><td class="num">₹1,600</td><td class="num">₹1,600</td><td class="num"><span class="paid">Paid ✓</span></td></tr>
+  </table>
+  <p style="margin-top:10px; font-size:13.5px; color:var(--muted);">Figures are as written on the bills shared for the wedding. Rental returns are due 5 Jan, 10 AM.</p>
+</section>
+
+<footer>
+  <div class="hearts">❤</div>
+  Pratik &amp; Aishwarya • Urvisha &amp; Ravi<br>
+  Engagement 2 Jan 2027, Heer Farm • Wedding 4 Jan 2027, Vedant Farm, Surat<br>
+  Built from the wedding invitations and bills — so everybody can prepare.
+</footer>
+</div>
+
+<script>
+(function(){
+  var today = new Date();
+  var iso = today.getFullYear() + '-' + String(today.getMonth()+1).padStart(2,'0') + '-' + String(today.getDate()).padStart(2,'0');
+  document.querySelectorAll('section.day').forEach(function(sec){
+    if (sec.getAttribute('data-day') === iso) {
+      sec.classList.add('today');
+      var b = document.createElement('span');
+      b.className = 'badge today-badge'; b.textContent = 'Today';
+      sec.querySelector('.day-head').appendChild(b);
+    }
+  });
+  document.querySelectorAll('#daynav a').forEach(function(a){
+    if (a.getAttribute('data-day') === iso) a.classList.add('today-link');
+  });
+  var wedding = new Date(2027, 0, 4);
+  var diff = Math.ceil((wedding - new Date(today.getFullYear(), today.getMonth(), today.getDate())) / 86400000);
+  var el = document.getElementById('countdown');
+  if (diff > 1) el.textContent = diff + ' days to the wedding';
+  else if (diff === 1) el.textContent = 'Tomorrow is the wedding day';
+  else if (diff === 0) el.textContent = 'Today is the wedding day!';
+  else el.textContent = 'Married on 4 January 2027';
+})();
+</script>
+</body>
+</html>
